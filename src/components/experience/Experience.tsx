@@ -75,7 +75,7 @@ const ExperienceRow = ({ item, index }: { item: ExperienceItem; index: number })
       <span className="absolute left-[14px] sm:left-[18px] top-9 sm:top-10 -translate-x-1/2 h-2.5 w-2.5 rounded-full bg-primary opacity-0 group-hover:opacity-100 blur-md transition-opacity duration-500" />
 
       {/* The Card */}
-      <div className="relative z-10 w-full rounded-none border border-transparent p-5 sm:p-6 transition-all duration-500 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:-translate-y-1.5 group-hover:scale-[1.025] group-hover:z-20 group-hover:bg-white/[0.03] group-hover:border-white/[0.08] group-hover:shadow-[0_24px_60px_-12px_rgba(0,0,0,0.5),0_0_30px_rgba(230,184,59,0.12)]">
+      <div className="relative z-10 w-full rounded-none border border-transparent p-5 sm:p-6 transition-all duration-500 ease-out group-hover:-translate-y-1.5 group-hover:scale-[1.025] group-hover:z-20 group-hover:bg-white/[0.03] group-hover:border-white/[0.08] group-hover:shadow-[0_24px_60px_-12px_rgba(0,0,0,0.5),0_0_30px_rgba(230,184,59,0.12)]">
 
         {/* Desktop: 3-column row */}
         <div className="hidden md:grid grid-cols-12 items-center gap-6">
